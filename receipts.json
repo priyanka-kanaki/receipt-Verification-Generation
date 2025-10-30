@@ -1,0 +1,91 @@
+[
+  {
+    "id": "47372885-e501-40c5-b2c5-4b916ddb7853",
+    "studentName": "Shripriya Karande",
+    "studentId": "12345",
+    "class": "B. Tech FY",
+    "amount": 100000,
+    "date": "2024-10-24",
+    "description": "Tuition fee",
+    "status": "verified",
+    "createdAt": "2025-10-24T10:55:28.533Z",
+    "hash": "fd33860ce858dd965e38b706f1c7e3228c57f8fb9193aeefaba56c2664576c4d",
+    "bankTransaction": {
+      "Date": "2024-10-24",
+      "Transaction ID": "TRX654321",
+      "Description": "Payment from Shripriya Karande - Tuition fee",
+      "Amount": "100000.00",
+      "UTR/Reference": "UTR987654321",
+      "Status": "Completed",
+      "Student Name": "Shripriya Karande",
+      "Student ID": "12345"
+    }
+  },
+  {
+    "id": "883cb90a-92b0-457c-9eeb-8bb49c6d1773",
+    "studentName": "Sanjana Narote",
+    "studentId": "67890",
+    "class": "B. Tech TY",
+    "amount": 1500,
+    "date": "2024-10-25",
+    "description": "Exam fee",
+    "status": "verified",
+    "createdAt": "2025-10-24T10:56:19.617Z",
+    "hash": "fecd6ab0108fcd91572da797fe3626255791575517fcbd06771cdf0599ff5297",
+    "bankTransaction": {
+      "Date": "2024-10-25",
+      "Transaction ID": "TRX123456",
+      "Description": "Payment from Sanjana Narote - Exam fee",
+      "Amount": "1500.00",
+      "UTR/Reference": "UTR123456789",
+      "Status": "Completed",
+      "Student Name": "Sanjana Narote",
+      "Student ID": "67890"
+    }
+  },
+  {
+    "id": "d47271d6-348a-4eb6-844b-7a9c42d0de85",
+    "studentName": "Priyanka Kanaki",
+    "studentId": "12345644",
+    "class": "B. tech ly",
+    "amount": 3000,
+    "date": "2025-09-09",
+    "description": "Hostel Fees",
+    "status": "verified",
+    "createdAt": "2025-10-24T11:21:08.670Z",
+    "hash": "bd0cc6987d18073b6d48431a1ec0df4994736499bc1e2692cdcf9fe241d68a56",
+    "bankTransaction": {
+      "Date": "2025-09-09",
+      "Transaction ID": "TRX009",
+      "Description": "Payment from Priyanka Kanaki - Fee Payment",
+      "Amount": "3000.00",
+      "UTR/Reference": "UTR852741963",
+      "Status": "Completed",
+      "Student Name": "Priyanka Kanaki",
+      "Student ID": "12345644"
+    }
+  
+  },
+  {
+    "id": "acfe44ca-c815-48d8-9887-0c5909dfd516",
+    "studentName": "Komal Kasabe",
+    "studentId": "2023-009",
+    "class": "B. tech SY",
+    "amount": 2725,
+    "date": "2024-01-23",
+    "description": "Payment from Komal Kasabe - Fee Payment",
+    "status": "verified",
+    "createdAt": "2025-10-24T12:02:11.602Z",
+    "hash": "357d8ace36938725a5e02f865565dd8bfcfa4713cdff8b1021e034f42a94a2ae",
+    "bankTransaction": {
+      "Date": "2024-01-23",
+      "Transaction ID": "TRX009",
+      "Description": "Payment from Komal Kasabe - Fee Payment",
+      "Amount": "2725.00",
+      "UTR/Reference": "UTR852741963",
+      "Status": "Completed",
+      "Student Name": "Komal Kasabe",
+      "Student ID": "2023-009"
+    }
+  }
+]

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Receipt System - Verify Receipt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">AI Receipt System</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="generate.html">Generate Receipt</a></li>
+                <li><a href="verify.html" class="active">Verify Receipt</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="verify-receipt">
+        <div class="container">
+            <h2>Verify Receipt</h2>
+            <form id="verify-form" class="form">
+                <div class="form-group">
+                    <label for="receiptId">Receipt ID *</label>
+                    <input type="text" id="receiptId" name="receiptId" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Verify Receipt</button>
+            </form>
+
+            <div id="verification-result" class="verification-result" style="display: none;">
+                <h3 id="verification-status"></h3>
+                <div id="receipt-info"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

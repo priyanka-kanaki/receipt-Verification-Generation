@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Receipt System - Admin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">AI Receipt System</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Dashboard</a></li>
+                <li><a href="generate.html">Generate Receipt</a></li>
+                <li><a href="verify.html">Verify Receipt</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="admin">
+        <div class="container">
+            <h2>Admin Settings</h2>
+            <div class="admin-section">
+                <h3>Database Connection</h3>
+                <p>Firebase Firestore is configured. Ensure your service account key is properly set up.</p>
+                <button id="test-db" class="btn btn-secondary">Test Database Connection</button>
+                <div id="db-status"></div>
+            </div>
+
+            <div class="admin-section">
+                <h3>System Statistics</h3>
+                <div id="system-stats">
+                    <!-- Stats will be populated here -->
+                </div>
+            </div>
+
+            <div class="admin-section">
+                <h3>AI Verification Settings</h3>
+                <p>Hash-based verification is enabled for receipt authenticity.</p>
+                <button id="regenerate-hashes" class="btn btn-warning">Regenerate All Hashes</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
